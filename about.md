@@ -4,9 +4,9 @@ title: About
 permalink: /about/
 ---
 
-Software Engineer II at Progress Software building scalable data pipelines and cloud integrations on the Domo platform. MS Computer Science candidate at Utah State University specializing in AI/ML with published research in IEEE and ACM. Nominated for TA of the Year 2025 for exceptional teaching in software engineering and multi-agent systems.
+Software Engineer II at **Progress Software** working on real-time data ingestion on the **Domo** platform. Finishing an M.S. in Computer Science at Utah State University, graduating summer 2027, with published research in **IEEE** and **ACM**. Nominated for **TA of the Year 2025**.
 
-Strong advocate for clean architecture, test-driven development, and twelve-factor methodology. Linux power user (Arch Linux with the Nix package manager) with hands-on systems programming through custom OS and standard-library projects.
+Strong advocate for clean architecture, test-driven development, and twelve-factor methodology. Linux user (Arch Linux with the Nix package manager) with hands-on systems programming through personal projects.
 
 ## Skills
 
@@ -29,16 +29,16 @@ Strong advocate for clean architecture, test-driven development, and twelve-fact
 ## Experience
 
 **Software Engineer II @ Progress Software** *(Sep 2026 - Present)*
-*   Promoted to Software Engineer II after Progress Software's acquisition of Domo, continuing on the same data core team building the query engine that runs the Domo platform.
-*   Ship features across Java, C++, and Go services covering DataSet ingestion, query execution, and data transformation, owning work end-to-end with increased autonomy and less oversight from senior engineers.
+*   Title became Software Engineer II when Progress Software acquired Domo; same data core team, now working on real-time data ingestion on the Domo platform.
+*   Ship features across Java, C++, and Go services for DataSet ingestion, query execution, and data transformation, owning them end-to-end, from design through rollout.
+*   Work on real-time data ingestion via change data capture (CDC), so customer data lands in the platform quickly and correctly.
 
-**Software Engineer I @ Domo** *(Apr 2026 - Sep 2026)*
-*   Build and ship features across Domo's data core — the query engine that runs the entire platform — working across Java, C++, and Go services covering DataSet ingestion, query execution, and data transformation.
-*   Dig into complex CRIs spanning Adrenaline DataFlow, Domo's custom database internals, and multi-service call stacks, tracking down root causes and shipping fixes.
-*   Implement Debezium-based CDC pipelines for real-time data replication, wiring up change event streams across distributed data sources.
-*   Work directly inside Domo's proprietary database engine and Adrenaline DataFlow, fixing correctness bugs and improving query execution performance at the storage and processing layer.
-*   Join customer support calls to help diagnose live data integration failures, translating deep technical findings into fast resolutions that directly unblock customers.
-*   Represented the data core team at Domopalooza — Domo's annual user conference — engaging with enterprise customers and showcasing platform capabilities.
+**Associate Software Engineer @ Domo** *(Apr 2026 - Sep 2026)*
+*   Built and shipped features across Java, C++, and Go services in Domo's data core, the query engine that runs the platform: DataSet ingestion, query execution, data transformation.
+*   Implemented Debezium-based CDC pipelines for real-time data replication across distributed data sources.
+*   Debugged CRIs that crossed Adrenaline DataFlow, Domo's custom database internals, and several services' call stacks, fixing correctness bugs and speeding up queries at the storage layer.
+*   Joined customer support calls to diagnose live data integration failures and get customers unblocked.
+*   Represented the data core team at Domopalooza, Domo's annual user conference, talking with enterprise customers about the platform.
 
 **Software Engineer Intern @ Domo** *(Sep 2025 - Apr 2026)*
 *   Led a team of 3 fellow interns, assigning tasks, unblocking teammates, and driving consistent sprint delivery across the internship program.
@@ -70,9 +70,8 @@ Strong advocate for clean architecture, test-driven development, and twelve-fact
 
 ## Education
 
-**M.S. in Computer Science (AI Specialization)** - Utah State University *(2025 - Present)*
-*   All coursework complete; thesis in progress: [khem](/projects/khem/), a prebiotic chemistry simulator in Rust
-*   Focus: Machine learning, multi-agent systems, distributed computing
+**M.S. in Computer Science** - Utah State University *(2025 - 2027)*
+*   Graduating summer 2027. Coursework in machine learning, high-performance computing (University of Utah supercomputers), and data mining.
 *   Published research in IEEE and ACM
 *   Nominated for TA of the Year 2025
 

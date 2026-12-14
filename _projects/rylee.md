@@ -3,12 +3,12 @@ layout: page
 title: Rylee - Chess Engine
 permalink: /projects/rylee/
 repo_url: https://github.com/funkybooboo/rylee
-description: A chess bot designed to mimic human behavior using AI techniques.
+description: A chess engine built with a group for my machine learning course, designed to mimic human playing behavior.
 ---
 
 **Repository:** [github.com/funkybooboo/rylee](https://github.com/funkybooboo/rylee)
 
-An advanced chess engine designed to mimic human playing behavior using AI techniques and machine learning. Unlike traditional engines optimized for perfect play, Rylee captures the nuances of human decision-making to create a more realistic and educational opponent.
+Rylee is a chess engine I built with a group for my machine learning course at Utah State. Instead of optimizing for perfect play, it tries to play like a human of a given rating, which makes it a more realistic and educational opponent.
 
 ## Goals
 
