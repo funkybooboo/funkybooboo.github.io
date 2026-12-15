@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Every Command I Run Twice: A Supply Chain for One Person"
-date:   2026-12-15 00:30:00 -0000
+date:   2026-12-14 23:00:00 -0000
 categories: linux dotfiles nix
 ---
 
